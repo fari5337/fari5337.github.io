@@ -38,6 +38,44 @@
     .contact-row{padding:19px 0}.contact-row a{transition:color .2s}.contact-list{border-top-color:#ffffff20}
     .photo-grid{display:grid;grid-template-columns:repeat(12,1fr);gap:16px}.photo-card{grid-column:span 6;position:relative;overflow:hidden;height:360px;border-radius:18px;border:1px solid #ffffff17;background:#111720}.photo-card:nth-child(3){grid-column:span 5}.photo-card:nth-child(4){grid-column:span 7}.photo-card img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .55s,filter .4s;filter:saturate(.92)}.photo-card:hover img{transform:scale(1.035);filter:saturate(1.08)}.photo-card:after{content:"";position:absolute;inset:35% 0 0;background:linear-gradient(transparent,#05070bd9)}.photo-label{position:absolute;z-index:1;left:20px;bottom:17px;font:10px var(--mono);letter-spacing:.14em;text-transform:uppercase;color:#f3f5f6}.project-card{display:flex;align-items:center;justify-content:space-between;gap:28px;border:1px solid #42d9ff35;border-radius:18px;padding:30px;background:radial-gradient(ellipse at 90% 40%,#24301a 0,transparent 42%),linear-gradient(115deg,#141a19,#10141b)}.project-brand{display:flex;align-items:center;gap:19px}.project-mark{width:62px;height:62px;display:grid;place-items:center;border-radius:17px;background:linear-gradient(145deg,#42d9ff,#2a9fce);color:#11160a;font-size:30px;font-weight:800;letter-spacing:-.1em;box-shadow:0 10px 34px #42d9ff24}.project-label{font:10px var(--mono);letter-spacing:.15em;color:var(--lime);text-transform:uppercase}.project-title{font-size:27px;letter-spacing:-.06em;margin:4px 0}.project-desc{font-size:12px;color:var(--muted);margin:0;max-width:560px}.project-status{font:10px var(--mono);color:#c5f3ff;border:1px solid #42d9ff42;border-radius:30px;padding:10px 13px;white-space:nowrap}
     @media(max-width:760px){.hero{grid-template-columns:1fr;gap:6px;padding-top:64px;padding-bottom:48px}.hero h1{font-size:clamp(62px,16vw,88px)}.hero-sub{font-size:17px}.visual{min-height:445px;margin-top:5px}.avatar{width:min(290px,72vw);height:400px;border-radius:36px}.halo{width:min(340px,86vw)}.tag-a{top:37px;right:0}.tag-b{bottom:35px;left:0}.section{padding-top:70px;padding-bottom:70px}.card{min-height:190px}.photo-card,.photo-card:nth-child(3),.photo-card:nth-child(4){grid-column:span 12;height:340px}.project-card{align-items:flex-start;flex-direction:column;padding:24px}.project-title{font-size:24px}}
+
+    /* Animated abstract technology backdrop — no personal photos or stock imagery. */
+    body{background:#070b14;isolation:isolate}
+    body:before{content:"";position:fixed;inset:0;z-index:-2;pointer-events:none;background:
+      radial-gradient(ellipse at 14% 20%,#073b624d 0,transparent 34%),
+      radial-gradient(ellipse at 82% 35%,#142b6b55 0,transparent 36%),
+      radial-gradient(ellipse at 52% 95%,#063c4a40 0,transparent 40%),
+      linear-gradient(135deg,#050810,#091321 52%,#060914);background-size:140% 140%;animation:ambient-drift 22s ease-in-out infinite alternate}
+    body:after{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;opacity:.2;background-image:
+      linear-gradient(120deg,transparent 0 48%,#16cfff55 49%,transparent 50%),
+      linear-gradient(30deg,transparent 0 48%,#287bff44 49%,transparent 50%);
+      background-size:190px 190px,260px 260px;mask-image:linear-gradient(to bottom,black,transparent 88%);animation:circuit-drift 35s linear infinite}
+    .topline{background:linear-gradient(90deg,#00d9ff,#247bff,#a855f7,#00d9ff);background-size:250% 100%;animation:neon-flow 9s linear infinite}
+    .visual{min-height:460px}
+    .tech-orbit{position:relative;width:min(390px,82vw);aspect-ratio:1;border-radius:50%;display:grid;place-items:center;filter:drop-shadow(0 0 35px #00bfff20)}
+    .tech-orbit:before,.tech-orbit:after{content:"";position:absolute;inset:4%;border-radius:50%;border:1px solid #13cfff30;box-shadow:0 0 35px #087aff12,inset 0 0 35px #087aff12}
+    .tech-orbit:after{inset:15%;border-color:#328bff45}
+    .orbit-ring{position:absolute;border:1px solid #18cfff55;border-radius:50%;transform:rotate(-28deg) scaleY(.42)}
+    .ring-one{inset:3%;animation:orbit-spin 20s linear infinite}
+    .ring-two{inset:14%;border-color:#8c5bff65;transform:rotate(42deg) scaleY(.55);animation:orbit-spin-reverse 27s linear infinite}
+    .orbit-core{width:35%;aspect-ratio:1;display:grid;place-items:center;border-radius:27%;border:1px solid #46dfff88;background:linear-gradient(145deg,#123c59,#101c39 65%,#26174c);color:#eafaff;font:800 clamp(38px,6vw,58px) var(--font);letter-spacing:-.1em;box-shadow:0 0 24px #00cfff40,0 0 85px #176bff30,inset 0 0 25px #40dfff20;transform:rotate(-8deg);animation:core-pulse 5s ease-in-out infinite}
+    .node{position:absolute;width:10px;height:10px;border-radius:50%;background:#70edff;box-shadow:0 0 9px #00d9ff,0 0 22px #00aaff}
+    .node-one{top:12%;left:25%;animation:node-float 5s ease-in-out infinite}
+    .node-two{right:8%;top:45%;animation:node-float 6s ease-in-out -2s infinite}
+    .node-three{bottom:12%;left:35%;animation:node-float 7s ease-in-out -3s infinite}
+    .float-tag{border-color:#2a9acb55;background:#0b1725dc;box-shadow:0 0 25px #008dff15;backdrop-filter:blur(12px)}
+    .card:hover{border-color:#27cfff70;box-shadow:0 14px 42px #007bff12}
+    .project-card{background:radial-gradient(ellipse at 90% 40%,#0b3a5355 0,transparent 42%),linear-gradient(115deg,#101b2a,#10141f);border-color:#25cfff45}
+    .project-mark{background:linear-gradient(145deg,#00d9ff,#236bff 70%,#8b5cf6);color:#06101a}
+    @keyframes ambient-drift{from{background-position:0% 30%}to{background-position:100% 70%}}
+    @keyframes circuit-drift{from{background-position:0 0,0 0}to{background-position:190px 190px,-260px 260px}}
+    @keyframes neon-flow{to{background-position:250% 0}}
+    @keyframes orbit-spin{to{transform:rotate(332deg) scaleY(.42)}}
+    @keyframes orbit-spin-reverse{to{transform:rotate(-318deg) scaleY(.55)}}
+    @keyframes core-pulse{0%,100%{box-shadow:0 0 24px #00cfff40,0 0 85px #176bff30,inset 0 0 25px #40dfff20}50%{box-shadow:0 0 35px #00cfff70,0 0 110px #176bff50,inset 0 0 35px #40dfff35}}
+    @keyframes node-float{0%,100%{transform:translate3d(0,0,0)}50%{transform:translate3d(8px,-13px,0)}}
+    @media(prefers-reduced-motion:reduce){body:before,body:after,.topline,.ring-one,.ring-two,.orbit-core,.node{animation:none!important}}
+
   </style>
 </head>
 <body>
@@ -45,7 +83,7 @@
   <header class="wrap nav">
     <a class="brand" href="#home" aria-label="Faraz Mehmood home"><span class="mark">FM</span><span>FARAZ<span style="color:var(--lime)">.</span></span></a>
     <nav class="links" id="navLinks" aria-label="Main navigation">
-      <a href="#about" data-en="About" data-ur="Mere baare mein">About</a><a href="#skills" data-en="What I do" data-ur="Mera kaam">What I do</a><a href="#aurax" data-en="AuraX" data-ur="AuraX">AuraX</a><a href="#gallery" data-en="Gallery" data-ur="Tasaveer">Gallery</a><a href="#contact" data-en="Contact" data-ur="Raabta">Contact</a>
+      <a href="#about" data-en="About" data-ur="Mere baare mein">About</a><a href="#skills" data-en="What I do" data-ur="Mera kaam">What I do</a><a href="#aurax">AuraX</a><a href="#contact" data-en="Contact" data-ur="Raabta">Contact</a>
     </nav>
     <div class="nav-actions"><button class="lang" id="langToggle" type="button" aria-label="Switch to Roman Urdu">EN / اردو</button><button class="menu" id="menuToggle" type="button" aria-label="Open navigation" aria-expanded="false">☰</button></div>
   </header>
@@ -53,16 +91,12 @@
     <section class="wrap hero" id="home">
       <div>
         <div class="eyebrow" data-en="App Developer · Technology Enthusiast" data-ur="Developer · Technology ka shauqeen">App Developer · Technology Enthusiast</div>
-        <h1 data-en="Faraz<br><span class='h1-accent'>Mehnood.</span>" data-ur="Faraz<br><span class='h1-accent'>Mehnood.</span>">Faraz<br><span class="h1-accent">Mehnood.</span></h1>
+        <h1 data-en="Faraz<br><span class='h1-accent'>Mehmood.</span>" data-ur="Faraz<br><span class='h1-accent'>Mehmood.</span>">Faraz<br><span class="h1-accent">Mehnood.</span></h1>
         <p class="hero-sub" data-en="Building useful digital experiences through technology." data-ur="Developer, aur technology ke practical kaam mein dilchaspi.">Building useful digital experiences through technology.</p>
         <p class="hero-copy" data-en="I’m interested in building digital products, exploring modern technology, and turning ideas into practical applications. I focus on thoughtful interfaces and useful experiences." data-ur="Mujhe computers, laptops, mobile phones aur electronics ke saath kaam karna pasand hai. Cheezon ko samajhna aur technical maslon ka practical hal dhoondhna meri dilchaspi hai.">I’m interested in building digital products, exploring modern technology, and turning ideas into practical applications. I focus on thoughtful interfaces and useful experiences.</p>
         <div class="cta-row"><a class="button" href="#contact"><span data-en="Get in touch" data-ur="Raabta karein">Get in touch</span><span aria-hidden="true">↗</span></a><a class="text-link" href="https://github.com/fari5337" target="_blank" rel="noreferrer">GitHub profile <span>↗</span></a></div>
       </div>
-      <div class="visual" aria-label="Faraz Mehmood portrait">
-        <div class="halo"></div><div class="float-tag tag-a"><span class="tag-dot"></span><span data-en="CURIOUS BY NATURE" data-ur="SEEKHNE KA SHAUQ">CURIOUS BY NATURE</span></div>
-        <div class="avatar"><img src="faraz-profile.jpeg" alt="Faraz Mehmood" fetchpriority="high"><span class="avatar-caption">Faraz Mehmood</span></div>
-        <div class="float-tag tag-b" data-en="DEV / TECH" data-ur="DEV / TECH">DEV / TECH</div>
-      </div>
+      <div class="visual" aria-hidden="true"><div class="tech-orbit"><span class="orbit-ring ring-one"></span><span class="orbit-ring ring-two"></span><span class="orbit-core">FM</span><i class="node node-one"></i><i class="node node-two"></i><i class="node node-three"></i></div><div class="float-tag tag-a"><span class="tag-dot"></span>BUILDING WITH PURPOSE</div><div class="float-tag tag-b">APP DEVELOPMENT · TECHNOLOGY</div></div>
     </section>
     <section class="section" id="about"><div class="wrap">
       <div class="section-head"><div><div class="section-kicker">01 / <span data-en="A little about me" data-ur="Mera ta'aruf">A little about me</span></div><h2 data-en="Curious about how<br>things work." data-ur="Cheezon ko samajhne<br>ka shauq.">Curious about how<br>things work.</h2></div><div class="section-note" data-en="A little about the developer behind the projects." data-ur="Projects ke peeche developer ka mukhtasar ta'aruf.">A little about the developer behind the projects.</div></div>
@@ -79,11 +113,7 @@
     </div></section>
     <section class="section" id="aurax"><div class="wrap">
       <div class="section-head"><div><div class="section-kicker">03 / <span data-en="A project in progress" data-ur="Jaari project">A project in progress</span></div><h2 data-en="Building with purpose." data-ur="Maqsad ke saath banana.">Building with purpose.</h2></div><div class="section-note" data-en="An Android application currently in development." data-ur="Android app project jis par development jaari hai.">An Android application currently in development.</div></div>
-      <article class="project-card"><div class="project-brand"><div class="project-mark">V</div><div><div class="project-label" data-en="Android app · In progress" data-ur="Android app · Kaam jaari hai">Android app · In progress</div><h3 class="project-title">AuraX</h3><p class="project-desc" data-en="An Android messaging app project focused on bringing people together through a thoughtful, accessible communication experience." data-ur="Android messaging app ka project jis par development jaari hai.">An Android messaging app project focused on bringing people together through a thoughtful, accessible communication experience.</p></div></div><span class="project-status" data-en="IN DEVELOPMENT ↗" data-ur="DEVELOPMENT JAARI ↗">IN DEVELOPMENT ↗</span></article>
-    </div></section>
-    <section class="section" id="gallery"><div class="wrap">
-      <div class="section-head"><div><div class="section-kicker">04 / <span data-en="Photo gallery" data-ur="Tasaveer">Photo gallery</span></div><h2 data-en="A few more frames." data-ur="Kuch aur yaadein.">A few more frames.</h2></div><div class="section-note" data-en="Portraits and a creative visual you shared." data-ur="Tumhari bheji hui portraits aur ek creative tasveer.">Portraits and a creative visual you shared.</div></div>
-      <div class="photo-grid"><figure class="photo-card"><img src="faraz-portrait-white.jpeg" alt="Faraz in a white shirt outdoors" loading="lazy"><figcaption class="photo-label" data-en="Portrait · Outdoor" data-ur="Portrait · Outdoor">Portrait · Outdoor</figcaption></figure><figure class="photo-card"><img src="faraz-portrait-gray.jpeg" alt="Faraz in a grey outfit" loading="lazy"><figcaption class="photo-label" data-en="Portrait · Profile" data-ur="Portrait · Profile">Portrait · Profile</figcaption></figure><figure class="photo-card"><img src="faraz-illustrated.jpeg" alt="Illustrated portrait of Faraz" loading="lazy"><figcaption class="photo-label" data-en="Illustrated portrait" data-ur="Illustrated portrait">Illustrated portrait</figcaption></figure><figure class="photo-card"><img src="faraz-dj-art.jpeg" alt="DJ Ma Silk music artwork" loading="lazy"><figcaption class="photo-label" data-en="DJ Ma Silk · Music visual" data-ur="DJ Ma Silk · Music visual">DJ Ma Silk · Music visual</figcaption></figure></div>
+      <article class="project-card"><div class="project-brand"><div class="project-mark">A</div><div><div class="project-label" data-en="Android app · In progress" data-ur="Android app · Kaam jaari hai">Android app · In progress</div><h3 class="project-title">AuraX</h3><p class="project-desc" data-en="An Android messaging app project focused on bringing people together through a thoughtful, accessible communication experience." data-ur="Android messaging app ka project jis par development jaari hai.">An Android messaging app project focused on bringing people together through a thoughtful, accessible communication experience.</p></div></div><span class="project-status" data-en="IN DEVELOPMENT ↗" data-ur="DEVELOPMENT JAARI ↗">IN DEVELOPMENT ↗</span></article>
     </div></section>
     <section class="section"><div class="wrap"><div class="about-band"><div><h3 data-en="Always learning, always curious." data-ur="Seekhne aur jaanne ka safar jaari hai.">Always learning, always curious.</h3><p data-en="Have a project, a question, or a technology problem to talk about?" data-ur="Koi project, sawal ya technology ka masla discuss karna hai?">Have a project, a question, or a technology problem to talk about?</p></div><a class="pill" href="#contact" data-en="LET’S TALK ↗" data-ur="BAAT KAREIN ↗">LET’S TALK ↗</a></div></div></section>
     <section class="section" id="contact"><div class="wrap contact"><div><div class="section-kicker">05 / <span data-en="Say hello" data-ur="Raabta karein">Say hello</span></div><h2 data-en="Let’s connect." data-ur="Rabtay mein rahein.">Let’s connect.</h2><p class="contact-intro" data-en="For a conversation, collaboration, or just to say hello, choose whichever way works for you." data-ur="Baat cheet, collaboration ya sirf salam ke liye apne pasandeeda tareeqe se rabta karein.">For a conversation, collaboration, or just to say hello, choose whichever way works for you.</p></div>
